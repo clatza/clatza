@@ -12,6 +12,10 @@ Me formé resolviendo problemas en olimpiadas de Matemáticas, Física y Químic
 ### Desarrollo
 Diseño sistemas web, aplicaciones y automatizaciones. Los proyectos para clientes viven en **The Niche Project**.
 
+**Proyectos destacados**
+- [Explore Tabasco](https://github.com/clatza/explore-tabasco): sitio turístico para visitantes internacionales del Mundial 2026 (English Access Scholarship Program, Embajada de EE. UU.). Líder de despliegue final.
+- [Balancán & Tren Maya](https://github.com/clatza/balancan): página de destino desarrollada en equipo para Explore Tabasco.
+
 `Python` `JavaScript` `TypeScript` `React` `PHP` `C#` `SQL` `Git` `Linux`
 
 ### Contacto
