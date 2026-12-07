@@ -1,16 +1,18 @@
-## Hi there 👋
+# Alejandro Clatza
 
-<!--
-**clatza/clatza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Tecnologías de la Información y Comunicación (Universidad Popular de la Chontalpa) y desarrollador full stack desde 2023.
 
-Here are some ideas to get you started:
+### Investigación
+Me formé resolviendo problemas en olimpiadas de Matemáticas, Física y Química y en concursos de programación. Hoy uso la computación, las matemáticas y las ciencias para estudiar problemas de distintas áreas, con un enfoque multidisciplinario.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Proyectos de investigación**
+- [pySISKI](https://github.com/clatza/pySISKI): criptoanálisis del cifrado Vigenère (examen Kasiski, índice de coincidencia y análisis de frecuencias).
+- [Colección de algoritmos](https://github.com/clatza/Colecci-n-de-Algoritmos-.py): algoritmos en Python para lógica y resolución de problemas.
+
+### Desarrollo
+Diseño sistemas web, aplicaciones y automatizaciones. Los proyectos para clientes viven en **The Niche Project**.
+
+`Python` `JavaScript` `TypeScript` `React` `PHP` `C#` `SQL` `Git` `Linux`
+
+### Contacto
+[LinkedIn](https://www.linkedin.com/in/alejandro-clatza-055b03305) · clatza9@gmail.com
